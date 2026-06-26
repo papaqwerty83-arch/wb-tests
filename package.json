@@ -1,0 +1,16 @@
+{
+  "name": "wb-tests",
+  "version": "1.0.0",
+  "description": "Wildberries E2E Tests with Playwright",
+  "scripts": {
+    "auth": "node tests/auth.setup.js",
+    "test": "npx playwright test --project=chromium",
+    "test:headed": "npx playwright test --project=chromium --headed",
+    "report": "npx playwright show-report reports/html"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
